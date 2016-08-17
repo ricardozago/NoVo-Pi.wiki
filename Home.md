@@ -23,5 +23,5 @@
 
 #### [Lista de Materiais](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/BoM.md)
 
-
+#### [Links Interessantes](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Links-interessantes)
 
