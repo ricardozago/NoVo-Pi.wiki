@@ -16,12 +16,12 @@
 * Lucas H. Gabrielli
 * Fabiano Fruett
 
-### Versão 1.0
+### Version 1.0
 
-#### [Funcionalidades](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Funcionalidade.md)
+#### [Functionalities](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Funcionalidade.md)
  
+#### [Material List](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/BoM.md)
 
-#### [Lista de Materiais](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/BoM.md)
+#### [Intereseting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Links-interessantes)
 
-#### [Links Interessantes](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Links-interessantes)
-
+#### [Stage of the Project](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Stage%20of%20the%20project.md)
