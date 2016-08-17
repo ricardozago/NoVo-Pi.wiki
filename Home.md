@@ -18,20 +18,10 @@
 
 ### Versão 1.0
 
-#### Funcionalidades
+#### [Funcionalidades](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Funcionalidade.md)
+ 
 
-- [ ] Controle pelo smartphone usando Wi-Fi
-- [ ] Comando por voz (Alexa)
-- [ ] Multiusuarios 
-- [ ] Acesso a mídia local
-- [ ] Comunicação com caixa de som Bluetooth 
-- [ ] LEDs tocando conforme a musica 
+#### [Lista de Materiais](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/BoM.md)
 
-#### Lista de Materiais
-
-- [x] Raspberry Pi 3
-- [x] Smartphone Android (SW)
-- [ ] Caixa de som Bluetooth (SW)
-- [ ] LEDs coloridos tocando conforme a musica (HW/SW)
 
 
