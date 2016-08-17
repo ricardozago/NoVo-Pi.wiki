@@ -1,3 +1,0 @@
-# Smartphone aplication
-
-## Need rework!
