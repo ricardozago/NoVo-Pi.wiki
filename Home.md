@@ -22,6 +22,6 @@
  
 #### [Material List](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/BoM.md)
 
-#### [Intereseting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Links-interessantes)
+#### [Intereseting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
 
 #### [Stage of the Project](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Stage%20of%20the%20project.md)
