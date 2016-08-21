@@ -12,3 +12,4 @@
 
 - [Gramofon Kickstarter page](https://www.kickstarter.com/projects/fon/gramofon-modern-cloud-jukebox) 
 - [Gramofon video introduction](https://vimeo.com/104402623) 
+- [Sonos](http://www.sonos.com/en-wo)
