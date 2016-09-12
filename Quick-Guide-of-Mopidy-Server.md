@@ -2,5 +2,14 @@
 
 ## Setup a MPD server with Mopidy on Raspberry to play your local files or Spotify streams
 
-## Local files
+### MPDroid
+
+### Local files
+
+### Spotify
+
+### The result
+
+**post video**
+
 
