@@ -10,7 +10,6 @@
 
 ## Related products
 
-- [Gramofon Kickstarter page](https://www.kickstarter.com/projects/fon/gramofon-modern-cloud-jukebox) 
-- [Gramofon video introduction](https://vimeo.com/104402623) 
+- [Gramofon](https://www.kickstarter.com/projects/fon/gramofon-modern-cloud-jukebox) 
 - [Sonos](http://www.sonos.com/en-wo)
 - [Chromecast Audio](https://www.google.com/chromecast/speakers/)
