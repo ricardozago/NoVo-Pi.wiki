@@ -1,8 +1,8 @@
-# Welcome to the Audio-on-Demand-Rasp wiki!
+# Welcome to the NoVo Pi wiki!
 
 ## Automation project using Raspberry Pi for the discipline IA 351 of the School of Electrical Engineering and Computation.
 
-### Goal: Build an Audio Center controlled by smartdevices/computers with Raspberry Pi.
+### Goal: Build an WiFi sound system powered by Raspberry Pi.
 
 
 ### Members:
