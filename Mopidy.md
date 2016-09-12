@@ -17,7 +17,7 @@ Mopidy is an extensible music server capable of being embedded on Raspberry Pi.
 
 2. Install Mopidy
 
-[Intallation Guide](https://docs.mopidy.com/en/latest/installation/debian/#debian-install)
+[Installation Guide](https://docs.mopidy.com/en/latest/installation/debian/#debian-install)
 
 3. Quick guide of Mopidy server
 
