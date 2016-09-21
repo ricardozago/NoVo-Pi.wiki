@@ -22,7 +22,7 @@
 
 #### [Functionalities](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Funcionalidade.md)
  
-#### [Material List](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/BoM.md)
+#### [Material List](https://github.com/ricardozago/NoVo-Pi/blob/master/BOM%20(Bill%20of%20Materials).md)
 
 #### [Intereseting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
 
