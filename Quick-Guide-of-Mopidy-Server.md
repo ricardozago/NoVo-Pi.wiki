@@ -4,11 +4,22 @@
 
 ### MPDroid
 
-  The
+  MPDroid is a MPD client for smartphone/tablet running Android OS. It's available at Google Play Store for free.
 
 ### Local files
 
+ The extension for playing local files is bundled in the default installation of Mopody. Before playing any new song, it's necessary to scan the directory where the music is located...
+
 ### Spotify
+
+ The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file...  
+
+### Spotify tunigo
+
+    Extension based on the Tunigo API to add browsing capabilities to the Spotify control. To install it, use the command sudo apt-get install mopidy-spotify-tunigo. It's not necessary to modify the configuration file to run it.
+
+More details can be found at: [Tunigo GitHub paga](https://github.com/trygveaa/mopidy-spotify-tunigo) 
+
 
 ### The result
 
