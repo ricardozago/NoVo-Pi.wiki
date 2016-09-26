@@ -22,7 +22,7 @@
 
 #### [Components Datasheets and Schematics](https://github.com/ricardozago/NoVo-Pi/wiki/Components-Datasheets-and-Schematics)
 
-#### [Functionalities](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Funcionalidade.md)
+#### [Functionalities](https://github.com/ricardozago/NoVo-Pi/blob/master/Features.md)
  
 #### [Material List](https://github.com/ricardozago/NoVo-Pi/blob/master/BOM%20(Bill%20of%20Materials).md)
 
