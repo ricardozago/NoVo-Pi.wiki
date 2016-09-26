@@ -1,0 +1,21 @@
+1) Update Raspbian Packages:
+
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
+2) Click on the Bluetooth symbol on the side of clock and then on "Add Device...":
+
+![01 - Discover Bluetooth Speaker](https://github.com/ricardozago/NoVo-Pi/blob/master/Wiki_Images/Bluetooth%20Audio/01%20-%20Discover%20Bluetooth%20Speaker.png)
+
+3) Turn on Bluetooth Speaker and put in the discovery mode:
+
+![02 - Search Bluetooth Speaker](https://github.com/ricardozago/NoVo-Pi/blob/master/Wiki_Images/Bluetooth%20Audio/02%20-%20Search%20Bluetooth%20Speaker.png)
+
+Successful connection:
+
+![03 - Add Bluetooth Speaker](https://github.com/ricardozago/NoVo-Pi/blob/master/Wiki_Images/Bluetooth%20Audio/03%20-%20Add%20Bluetooth%20Speaker.png)
+
+4) Select Bluetooth Speaker clicking with the right botton on the Speaker icon on the side of clock:
+
+![04 - Select Bluetooth Speaker](https://github.com/ricardozago/NoVo-Pi/blob/master/Wiki_Images/Bluetooth%20Audio/04%20-%20Select%20Bluetooth%20Speaker.png)
