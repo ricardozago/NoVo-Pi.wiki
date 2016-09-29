@@ -1,0 +1,1 @@
+# Setup a fix IP address on the Raspberry
