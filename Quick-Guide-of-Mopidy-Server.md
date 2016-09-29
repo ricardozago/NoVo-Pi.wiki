@@ -4,7 +4,7 @@
 
 ##General notes
 
-Mopidy has different commands and configuration files for use as client or server. The general form of a mopidy command running as a service is:
+Mopidy has different commands and configuration files for use as client or server. In this tutorial, we will be focusing in the server side of Mopidy. The general form of a Mopidy command running as a service is:
 
     sudo mopidyctl <subcommand>. 
 
@@ -35,7 +35,18 @@ The extension for playing local files is bundled in the default installation of 
 
     sudo mopidyctl local scan
 
-More details can be found [here](https://docs.mopidy.com/en/latest/ext/local/)
+# Give more information
+
+To give an example, let's do a step-by-step walkthrough of transfering a music folder from a flash pendrive to the Raspberry Pi and play it using Mopidy.
+
+
+1 Mount the pendrive in the raspberry with the command ...
+2 copy the Music directory from ... to ...
+3 update Mopidy libary with the scan command
+4 open MPDroid and config
+5 play
+
+More details about playing local files can be found [here](https://docs.mopidy.com/en/latest/ext/local/)
 
 ### Spotify
 
