@@ -29,6 +29,8 @@ MPDroid is a MPD client for smartphone/tablet running Android OS. It's available
 
 Download it [here](https://play.google.com/store/apps/details?id=com.namelessdev.mpdroid&hl=pt_BR)
 
+To configura MPDroid to work with your Raspberry, go to Settings -> DEFAULT CONNECTION -> Host and put the IP address of the Rasoberry.
+
 ### Local files
 
 The extension for playing local files is bundled in the default installation of Mopody. When adding or deleting songs, it's necessary to update Mopidy local library with the command:
