@@ -4,7 +4,7 @@
 
 ##General notes
 
-Mopidy has different commands and configuration files for use as client or server. In this tutorial, we will be focusing in the server side of Mopidy. The general form of a Mopidy command running as a service is:
+Mopidy has different commands and configuration files for use as client or server. In this tutorial, we will be focusing in the server side of Mopidy. It's assumed that the Raspberry has a [fixed IP address](https://github.com/ricardozago/NoVo-Pi/wiki/Setup-a-fix-IP-address-on-the-Raspberry) in your local network. The general form of a Mopidy command running as a service is:
 
     sudo mopidyctl <subcommand>. 
 
