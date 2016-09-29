@@ -100,7 +100,9 @@ More details about playing local files can be found [here](https://docs.mopidy.c
 
 ### Spotify
 
-The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file...  
+The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file.
+The path to the configuration file of Mopidy server is etc/mopidy/mopidy.conf. Open the file in a text editor with root privileges, as for example with:
+    sudo nano mopidy.conf  
 
 More details can be found [here](https://github.com/mopidy/mopidy-spotify)
 
