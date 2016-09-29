@@ -37,7 +37,7 @@ The extension for playing local files is bundled in the default installation of 
 
     sudo mopidyctl local scan
 
-# Give more information
+The local files should be put in the directory local under the path /var/lib/mopidy/local
 
 As an example, let's do a step-by-step walkthrough of transfering a music folder from a USB flash drive to the Raspberry Pi and play it using Mopidy.
 
@@ -70,20 +70,31 @@ to check if the new drive was recognized. It will usually refer to "/sdax", wher
 
 To mount the drive in the flash folder, use the command:
 
-    sudo mount /dev/sdax /media/usb -o uid=pi,gid=pi
+    sudo mount /dev/sdax /media/flash -o uid=pi,gid=pi
 
 #### Step 4 - Copy the Music folder from the flash drive to the Mopidy music library
 
-3 update Mopidy libary with the scan command
-4 open MPDroid and config
+4.1 Supposing the music folder it's on the root of the flash driver, copy the folder with the command
 
-#### Step 5 - Unmount the flash drive
+    sudo cp -r /media/flash/music_folder_name /var/lib/mopidy/local
+
+4.2 Raspberry user must own this folder. To do this, use the command
+
+        sudo chown -R pi:pi /var/lib/mopidy/local
+
+#### Step 5 - Update Mopidy library
+
+5.1 Update Mopidy library with the command:
+
+    sudo mopidyctl local scan
+
+#### Step 6 - Unmount the flash drive
 
 Before removing the flash drive from Raspberry, it's necessary to unmount it with the command:
 
     umount /media/flash
 
-5 play
+#### Final Step - Open the MPdroid, create your playlist and enjoy
 
 More details about playing local files can be found [here](https://docs.mopidy.com/en/latest/ext/local/)
 
