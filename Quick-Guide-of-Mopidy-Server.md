@@ -10,7 +10,11 @@ Mopidy has different commands and configuration files for use as client or serve
 
 The configuration files for Mopidy  server are located at 
 
-    /etc/mopidy/mopidy.conf.
+    /etc/mopidy/mopidy.conf
+
+The local music library is located at
+
+    /var/lib/mopidy/local 
 
 The basic command for Mopidy server are:
 
@@ -29,7 +33,7 @@ MPDroid is a MPD client for smartphone/tablet running Android OS. It's available
 
 Download it [here](https://play.google.com/store/apps/details?id=com.namelessdev.mpdroid&hl=pt_BR)
 
-To configura MPDroid to work with your Raspberry, go to Settings -> DEFAULT CONNECTION -> Host and put the IP address of the Rasoberry.
+To configura MPDroid to work with your Raspberry, go to Settings -> DEFAULT CONNECTION -> Host and put the IP address of the Raspberry.
 
 ### Local files
 
@@ -37,17 +41,19 @@ The extension for playing local files is bundled in the default installation of 
 
     sudo mopidyctl local scan
 
-The local files should be put in the directory local under the path /var/lib/mopidy/local
+The local files should be put in the directory local under the path: 
+
+    /var/lib/mopidy/local
 
 As an example, let's do a step-by-step walkthrough of transfering a music folder from a USB flash drive to the Raspberry Pi and play it using Mopidy.
 
-#### Step 1 - Get UUID of the USB flash driver
+#### Step 1 - Get the name of the USB flash driver
 
 1.1 Run the command 
 
     ls -l /dev/disk/by-uuid
 
-to check the list of drives currently on the Raspberry
+to check the list of drivers currently on the Raspberry
 
 1.2 Plug in the usb flash drive with the music folder in the Raspberry
 
@@ -56,9 +62,10 @@ to check the list of drives currently on the Raspberry
     ls -l /dev/disk/by-uuid
 
 to check if the new drive was recognized. It will usually refer to "/sdax", where x is an integer. 
+
 #### Step 2 - Create a Mount Point
 
-2.1 Create a folder to point to the content of the flash drive
+2.1 Create a folder to point to the content of the flash drive. We created it with the name 'flash', but you can name it as you want it.
 
     sudo mkdir /media/flash
 
@@ -72,6 +79,8 @@ To mount the drive in the flash folder, use the command:
 
     sudo mount /dev/sdax /media/flash -o uid=pi,gid=pi
 
+where **x** is the integer saw in the uuid list.
+
 #### Step 4 - Copy the Music folder from the flash drive to the Mopidy music library
 
 4.1 Supposing the music folder it's on the root of the flash driver, copy the folder with the command
@@ -80,7 +89,7 @@ To mount the drive in the flash folder, use the command:
 
 4.2 Raspberry user must own this folder. To do this, use the command
 
-        sudo chown -R pi:pi /var/lib/mopidy/local
+        sudo chown -R pi:pi /var/lib/mopidy/local/music_folder_name
 
 #### Step 5 - Update Mopidy library
 
@@ -96,7 +105,7 @@ Before removing the flash drive from Raspberry, it's necessary to unmount it wit
 
 #### Final Step - Open the MPdroid, create your playlist and enjoy
 
-More details about playing local files can be found [here](https://docs.mopidy.com/en/latest/ext/local/)
+More details about the local file extension can be found [here](https://docs.mopidy.com/en/latest/ext/local/)
 
 ### Spotify
 
@@ -111,16 +120,20 @@ password = 'spotify_password'
 
 Done. Now your Mopidy server it's ready to stream songs from spotify.
 
-More details about the Spotify extension can be found [here](https://github.com/mopidy/mopidy-spotify)
+More details about the Mopidy Spotify extension can be found [here](https://github.com/mopidy/mopidy-spotify)
 
 ### Spotify tunigo
 
-Extension based on the Tunigo API to add browsing capabilities to the Spotify control. To install it, use the command sudo apt-get install mopidy-spotify-tunigo. It's not necessary to modify the configuration file to run it.
+Extension based on the Tunigo API to add browsing capabilities to the Spotify control in your Mopidy client. To install it, use the command:
 
-More details can be found [here](https://github.com/trygveaa/mopidy-spotify-tunigo) 
+    sudo apt-get install mopidy-spotify-tunigo 
 
+It's not necessary to modify the configuration file to run it.
 
-### [The result](https://www.youtube.com/watch?v=LCpIH9KbgxE)
+More details about the Spotify tunigo for Mopidy can be found [here](https://github.com/trygveaa/mopidy-spotify-tunigo) 
+
+##The final[ result](https://www.youtube.com/watch?v=LCpIH9KbgxE)
+
 
 
 
