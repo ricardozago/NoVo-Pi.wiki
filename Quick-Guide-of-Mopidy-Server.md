@@ -63,6 +63,6 @@ More details can be found [here](https://github.com/trygveaa/mopidy-spotify-tuni
 
 ### The result
 
-**post video**
+
 
 
