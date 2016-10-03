@@ -24,7 +24,7 @@ Successful connection:
 
 If you have any issues with default Bluetooth support, you can install blueman following [these instructions](https://www.raspberrypi.org/magpi/bluetooth-audio-raspberry-pi-3/).
 
-##Connect to Bluetooth Speaker using
+##Connect to Bluetooth Speaker using Terminal
 
 1) Update Raspbian Packages:
 
@@ -55,3 +55,5 @@ If you have any issues with default Bluetooth support, you can install blueman f
 7) Select Bluetooth Speaker clicking with the right botton on the Speaker icon on the side of clock:
 
 ![04 - Select Bluetooth Speaker](https://github.com/ricardozago/NoVo-Pi/blob/master/Wiki_Images/Bluetooth%20Audio/04%20-%20Select%20Bluetooth%20Speaker.png)
+
+[Good link to learn more.](https://www.maker.io/en/blogs/raspberry-pi-3-how-to-configure-wi-fi-and-bluetooth/03fcd2a252914350938d8c5471cf3b63)
