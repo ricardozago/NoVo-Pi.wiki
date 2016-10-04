@@ -101,7 +101,7 @@ where **x** is the integer saw in the uuid list.
 
 Before removing the flash drive from Raspberry, it's necessary to unmount it with the command:
 
-    umount /media/flash
+    sudo umount /media/flash
 
 #### Final Step - Open the MPdroid, create your playlist and enjoy
 
