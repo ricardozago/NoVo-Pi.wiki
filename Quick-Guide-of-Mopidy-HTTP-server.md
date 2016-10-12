@@ -103,6 +103,7 @@ More details about the local file extension can be found [here](https://docs.mop
 
 The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file.
 The path to the configuration file of Mopidy server is etc/mopidy/mopidy.conf. Open the file in a text editor with root privileges, as for example with nano
+
     sudo nano mopidy.conf
 
 and add to the [spotify] header the following values:
@@ -128,12 +129,12 @@ More details about the Spotify tunigo for Mopidy can be found [here](https://git
 
 Moped is a Mopidy Web Client capable of running in the most popular browsers. The instructions to install it on your Raspberry cab be found [here](https://github.com/martijnboland/moped)
 
-Before using Moped, you must edit the Mopidy config file:
+Before using Moped, you must edit the Mopidy config header [http] with the following:
 
-PUT
+hostname = Raspberry IP address
+port = 6680
 
 To access Moped from a browser, put the following URL in the address field: hostname:port/moped
-
 
 ##The final[ result]()
 
