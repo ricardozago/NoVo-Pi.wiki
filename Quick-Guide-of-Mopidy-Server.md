@@ -1,10 +1,10 @@
-#Quick guide of Mopidy server
+#Quick guide of Mopidy MPD server
 
 ## Setup a MPD server with Mopidy on Raspberry to play your local files or Spotify streaming
 
 ##General notes
 
-Mopidy has different commands and configuration files for use as client or server. In this tutorial, we will be focusing in the server side of Mopidy. It's assumed that the Raspberry has a [fixed IP address](https://github.com/ricardozago/NoVo-Pi/wiki/Setup-a-fix-IP-address-on-the-Raspberry) in your local network. The general form of a Mopidy command running as a service is:
+Mopidy has different commands and configuration files running as your own user or a service. In this tutorial, we will be focusing in the service run of Mopidy. It's assumed that the Raspberry has a [fixed IP address](https://github.com/ricardozago/NoVo-Pi/wiki/Setup-a-fix-IP-address-on-the-Raspberry) in your local network. The general form of a Mopidy command running as a service is:
 
     sudo mopidyctl <subcommand>. 
 
