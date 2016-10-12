@@ -8,7 +8,7 @@ Mopidy has different commands and configuration files running as your own user o
 
     sudo mopidyctl <subcommand>. 
 
-The configuration files for Mopidy  server are located at 
+The configuration files for Mopidy  running as a service are located at 
 
     /etc/mopidy/mopidy.conf
 
@@ -16,13 +16,13 @@ The local music library is located at
 
     /var/lib/mopidy/local 
 
-The basic command for Mopidy server are:
+The basic command for Mopidy running as a service are:
 
     sudo service mopidy start
     sudo service mopidy stop
     sudo service mopidy restart
 
-To check if the server is running and it status, run:
+To check if the Mopidy is running and it status, run:
 
     sudo service mopidy status
 
@@ -110,7 +110,7 @@ More details about the local file extension can be found [here](https://docs.mop
 ### Spotify
 
 The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file.
-The path to the configuration file of Mopidy server is etc/mopidy/mopidy.conf. Open the file in a text editor with root privileges, as for example with nano
+The path to the configuration file of Mopidy service is etc/mopidy/mopidy.conf. Open the file in a text editor with root privileges, as for example with nano
     sudo nano mopidy.conf
 
 and add to the [spotify] header the following values:
@@ -118,7 +118,7 @@ and add to the [spotify] header the following values:
 username = 'spotify_username'
 password = 'spotify_password'
 
-Done. Now your Mopidy server it's ready to stream songs from spotify.
+Done. Now your Mopidy it's ready to stream songs from spotify.
 
 More details about the Mopidy Spotify extension can be found [here](https://github.com/mopidy/mopidy-spotify)
 
