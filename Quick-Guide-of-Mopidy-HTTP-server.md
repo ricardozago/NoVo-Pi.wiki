@@ -129,6 +129,10 @@ More details about the Spotify tunigo for Mopidy can be found [here](https://git
 
 Moped is a Mopidy Web Client capable of running in the most popular browsers. The instructions to install it on your Raspberry cab be found [here](https://github.com/martijnboland/moped)
 
+Install Moped with:
+
+    sudo pip install Mopidy-Moped
+
 Before using Moped, you must edit the Mopidy config header [http] with the following:
 
 hostname = Raspberry IP address
@@ -136,9 +140,8 @@ port = 6680
 
 To access Moped from a browser, put the following URL in the address field: hostname:port/moped
 
+Local address will be:
+
+    http://127.0.0.1:6680/moped/
+
 ##The final[ result]()
-
-
-
-
-
