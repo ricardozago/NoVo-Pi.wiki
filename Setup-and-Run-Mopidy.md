@@ -18,7 +18,19 @@ Open the configuration file and uncomment the content of the following headers:
 
 [local]
 
-PUT
+enabled = true
+library = json
+media_dir = $XDG_MUSIC_DIR
+scan_timeout = 1000
+excluded_file_extensions =
+  .directory
+  .html
+  .jpeg
+  .jpg
+  .log
+  .nfo
+  .png
+  .txt
 
 [http]
 
