@@ -2,23 +2,35 @@
 
 ## Setup Mopidy music server controlled by HTTP to play local files and Spotify streams
 
-##General notes
+##Overview
 
-The configuration files for Mopidy are located at 
-
-    ~/.config/mopidy/mopidy.conf
-
-The local music library is located at
-
-    PUT
-
-The only command needed to start the server is
+In order to Mopidy to work correctly it is mandatory to set up its configuration file accordingly. To create the configuration file, run the command
 
     mopidy
 
-To check if Mopidy is running and it status, run:
+at the terminal. You can interrupt the server after a few seconds and go to the configuration file. The path to find it is
 
-    sudo service mopidy status
+    ~/.config/mopidy/mopidy.conf
+
+where ~ indicates your home directory. For instance, if you are logged in the account named 'my_account', the complete path would be /home/my_account/.config/mopidy/mopidy.conf.
+
+Open the configuration file and uncomment the content of the following headers:
+
+[local]
+
+PUT
+
+[http]
+
+enabled = true
+hostname = 127.0.0.1
+port = 6680
+static_dir =
+zeroconf = Mopidy HTTP server on $hostname
+
+
+[spotify]
+
 
 
 
