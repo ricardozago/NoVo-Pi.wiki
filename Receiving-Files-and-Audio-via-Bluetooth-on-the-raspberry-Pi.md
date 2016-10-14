@@ -15,3 +15,7 @@ This file can be edited with nano using this command:
 Now you just need run OPP service to receive files:
 
     sudo obexpushd -B -n
+
+## Using as Bluetooth Speaker
+
+It's very hard configure Raspberry Pi, [this tutorial is a good start](http://raspberrypi.stackexchange.com/questions/47708/setup-raspberry-pi-3-as-bluetooth-speaker).
