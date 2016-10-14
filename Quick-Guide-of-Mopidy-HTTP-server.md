@@ -35,7 +35,7 @@ The extension for playing local files is bundled in the default installation of 
 
 The local files should be put in the directory local under the path: 
 
-    /var/lib/mopidy/media
+    /var/lib/mopidy/local
 
 As an example, let's do a step-by-step walkthrough of transfering a music folder from a USB flash drive to the Raspberry Pi and play it using Mopidy.
 
