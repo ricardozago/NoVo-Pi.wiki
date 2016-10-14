@@ -6,7 +6,7 @@ Mopidy is an extensible music server capable of being embedded on Raspberry Pi. 
 ## Contents
 
 1. Installing Mopidy on Raspberry Pi
-2. Quick guide of Mopidy server
+2. Quick guide to run Mopidy
 
 ## Installing Mopidy in the Raspberry Pi
 
@@ -15,7 +15,7 @@ Mopidy is an extensible music server capable of being embedded on Raspberry Pi. 
  [Installation Guide](https://docs.mopidy.com/en/latest/installation/debian/#debian-install)
  It is assumed Raspbian Jessie as the OS
 
-### 2. Quick guide of Mopidy server
+### 2. Quick guide to run Mopidy
 
  [Learn how to play music from RasPi with a MPD client and Mopidy server]()
 
