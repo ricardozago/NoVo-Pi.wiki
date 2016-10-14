@@ -121,13 +121,13 @@ where **x** is the integer saw in the uuid list.
 
 4.2 Raspberry user must own this folder. To do this, use the command
 
-        sudo chown -R pi:pi PUTTTTT
+        sudo chown -R pi:pi ~/Music/music_folder_name
 
 #### Step 5 - Update Mopidy library
 
 5.1 Update Mopidy library with the command:
 
-
+    mopidy local scab
 
 #### Step 6 - Unmount the flash drive
 
@@ -139,9 +139,7 @@ More details about the local file extension can be found [here](https://docs.mop
 
 ### Spotify
 
-The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file. Note that this credentials must be from Spotify. Facebook log in will not work.
-
-Done. Now Mopidy it's ready to stream songs from spotify.
+The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file. Note that this credentials must be from Spotify. Facebook login will not work.
 
 More details about the Mopidy Spotify extension can be found [here](https://github.com/mopidy/mopidy-spotify)
 
@@ -165,9 +163,4 @@ hostname = Raspberry_IP_address
 
 To access Moped from a browser, put the following URL in the address field: hostname:port/moped
 
-##The final[result]()
-
-
-
-
-
+##The final [result]()
