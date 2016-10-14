@@ -16,23 +16,34 @@ where ~ indicates your home directory. For instance, if you are logged in the ac
 
 Open the configuration file and uncomment the content of the following headers:
 
-[local]
+**[local]**
 
 enabled = true
+
 library = json
+
 media_dir = $XDG_MUSIC_DIR
+
 scan_timeout = 1000
+
 excluded_file_extensions =
   .directory
+
   .html
+
   .jpeg
+
   .jpg
+
   .log
+
   .nfo
+
   .png
+
   .txt
 
-[http]
+**[http]**
 
 enabled = true
 
@@ -45,23 +56,26 @@ static_dir =
 zeroconf = Mopidy HTTP server on $hostname
 
 
-[spotify]
+**[spotify]**
 
 enabled=true
+
 username=spotify_username
+
 password=spotify_password
+
 bitrate=160
+
 volume_normalization=true
 
 
 ### Local files
 The extension for playing local files is bundled in the default installation of Mopody. When adding or deleting songs, it's necessary to update Mopidy local library with the command:
 
-    sudo mopidyctl local scan
 
 The local files should be put in the directory local under the path: 
 
-    /var/lib/mopidy/media
+
 
 As an example, let's do a step-by-step walkthrough of transfering a music folder from a USB flash drive to the Raspberry Pi and play it using Mopidy.
 
@@ -103,17 +117,17 @@ where **x** is the integer saw in the uuid list.
 
 4.1 Supposing the music folder it's on the root of the flash driver, copy the folder with the command
 
-    sudo cp -r /media/flash/music_folder_name /var/lib/mopidy/local
+    sudo cp -r /media/flash/music_folder_name PUTTTTTTT
 
 4.2 Raspberry user must own this folder. To do this, use the command
 
-        sudo chown -R pi:pi /var/lib/mopidy/local/music_folder_name
+        sudo chown -R pi:pi PUTTTTT
 
 #### Step 5 - Update Mopidy library
 
 5.1 Update Mopidy library with the command:
 
-    sudo mopidyctl local scan
+
 
 #### Step 6 - Unmount the flash drive
 
@@ -121,22 +135,11 @@ Before removing the flash drive from Raspberry, it's necessary to unmount it wit
 
     sudo umount /media/flash
 
-#### Final Step - Open the MPdroid, create your playlist and enjoy
-
 More details about the local file extension can be found [here](https://docs.mopidy.com/en/latest/ext/local/)
 
 ### Spotify
 
-The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file.
-The path to the configuration file of Mopidy service is ~/.config/mopidy/mopidy.conf. Open the file in a text editor with root privileges, as for example with nano
-
-    sudo nano mopidy.conf
-
-and add to the [spotify] header the following values:
-
-username = 'spotify_username'
-password = 'spotify_password'
-
+The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file. Note that this credentials must be from Spotify. Facebook log in will not work.
 
 Done. Now Mopidy it's ready to stream songs from spotify.
 
@@ -158,12 +161,11 @@ Moped is a Mopidy Web Client capable of running in the most popular browsers. Th
 
 Before using Moped, you must edit the Mopidy config header [http] with the following:
 
-hostname = Raspberry IP address
-port = 6680
+hostname = Raspberry_IP_address
 
 To access Moped from a browser, put the following URL in the address field: hostname:port/moped
 
-##The final[ result]()
+##The final[result]()
 
 
 
