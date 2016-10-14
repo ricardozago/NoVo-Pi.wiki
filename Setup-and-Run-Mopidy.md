@@ -1,5 +1,4 @@
-#Quick guide of Mopidy HTTP
-
+# Setup and Run Mopidy
 ## Setup Mopidy music server controlled by HTTP to play local files and Spotify streams
 
 ##Overview
