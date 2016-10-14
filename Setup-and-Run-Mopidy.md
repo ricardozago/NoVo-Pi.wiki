@@ -23,15 +23,23 @@ PUT
 [http]
 
 enabled = true
+
 hostname = 127.0.0.1
+
 port = 6680
+
 static_dir =
+
 zeroconf = Mopidy HTTP server on $hostname
 
 
 [spotify]
 
-
+enabled=true
+username=spotify_username
+password=spotify_password
+bitrate=160
+volume_normalization=true
 
 
 ### Local files
