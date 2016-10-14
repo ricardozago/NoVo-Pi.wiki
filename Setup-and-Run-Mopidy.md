@@ -4,7 +4,7 @@
 
 ##Overview
 
-In order to Mopidy to work correctly it is mandatory to set up its configuration file accordingly. To create the configuration file, run the command
+In order to Mopidy to work correctly it is mandatory to set up its configuration file appropiately. To create the configuration file, run the command
 
     mopidy
 
@@ -18,64 +18,64 @@ Open the configuration file and uncomment the content of the following headers:
 
 **[local]**
 
-enabled = true
+    enabled = true
 
-library = json
+    library = json
 
-media_dir = $XDG_MUSIC_DIR
+    media_dir = $XDG_MUSIC_DIR
 
-scan_timeout = 1000
+    scan_timeout = 1000
 
-excluded_file_extensions =
-  .directory
+    excluded_file_extensions =
+      
+    .directory
 
-  .html
+    .html
 
-  .jpeg
+    .jpeg
 
-  .jpg
+    .jpg
 
-  .log
+    .log
 
-  .nfo
+    .nfo
 
-  .png
+    .png
 
-  .txt
+    .txt
 
 **[http]**
 
-enabled = true
+    enabled = true
 
-hostname = 127.0.0.1
+    hostname = 127.0.0.1
 
-port = 6680
+    port = 6680
 
-static_dir =
+    static_dir =
 
-zeroconf = Mopidy HTTP server on $hostname
+    zeroconf = Mopidy HTTP server on $hostname
 
 
 **[spotify]**
 
-enabled=true
+    enabled=true
 
-username=spotify_username
+    username=spotify_username
 
-password=spotify_password
+    password=spotify_password
 
-bitrate=160
+    bitrate=160
 
-volume_normalization=true
+    volume_normalization=true
 
 
 ### Local files
+
 The extension for playing local files is bundled in the default installation of Mopody. When adding or deleting songs, it's necessary to update Mopidy local library with the command:
 
 
-The local files should be put in the directory local under the path: 
-
-
+The default media directory is $XDG_MUSIC_DIR, which means that its located in under the Music folder of your user (probably will be ~/Music). All local files should be put in this directory.
 
 As an example, let's do a step-by-step walkthrough of transfering a music folder from a USB flash drive to the Raspberry Pi and play it using Mopidy.
 
@@ -117,7 +117,7 @@ where **x** is the integer saw in the uuid list.
 
 4.1 Supposing the music folder it's on the root of the flash driver, copy the folder with the command
 
-    sudo cp -r /media/flash/music_folder_name PUTTTTTTT
+    sudo cp -r /media/flash/music_folder_name ~/Music
 
 4.2 Raspberry user must own this folder. To do this, use the command
 
