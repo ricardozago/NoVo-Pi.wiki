@@ -25,7 +25,7 @@
 
 #### [Stage of the Project](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Stage%20of%20the%20project.md)
 
-Guides
+## Guides
 
 #### [Connecting to Bluetooth Speaker](https://github.com/ricardozago/NoVo-Pi/wiki/Connecting-to-Bluetooth-Speaker)
 
