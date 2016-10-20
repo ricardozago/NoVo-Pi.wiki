@@ -1,3 +1,5 @@
+Kicad was used to create our board. Schematics, netlist and board layout are on [this folder](https://github.com/ricardozago/NoVo-Pi/tree/master/PCB) on the "code" tab.
+
 Integrated Circuits:
 
 1x - [PCF8591 - 8-bit A/D and D/A converter](http://www.nxp.com/documents/data_sheet/PCF8591.pdf) - 2,5 V to 6 V - I²C Interface
