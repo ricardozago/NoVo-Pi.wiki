@@ -15,9 +15,7 @@
 * Lucas H. Gabrielli
 * Fabiano Fruett
 
-### Version 1.0
-
-#### [Components Datasheets and Schematics](https://github.com/ricardozago/NoVo-Pi/wiki/Components-Datasheets-and-Schematics)
+#### [LED board Kicad Schematics and ICs Datasheets](https://github.com/ricardozago/NoVo-Pi/wiki/LED-board-Kicad-Schematics-and-ICs-Datasheets)
 
 #### [Functionalities](https://github.com/ricardozago/NoVo-Pi/blob/master/Features.md)
  
