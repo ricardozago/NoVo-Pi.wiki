@@ -25,4 +25,10 @@
 
 #### [Stage of the Project](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Stage%20of%20the%20project.md)
 
+Guides
+
 #### [Connecting to Bluetooth Speaker](https://github.com/ricardozago/NoVo-Pi/wiki/Connecting-to-Bluetooth-Speaker)
+
+#### [Receiving Files and Audio via Bluetooth on the raspberry Pi](https://github.com/ricardozago/NoVo-Pi/wiki/Receiving-Files-and-Audio-via-Bluetooth-on-the-raspberry-Pi)
+
+#### [Setup a fix IP address on the Raspberry](https://github.com/ricardozago/NoVo-Pi/wiki/Setup-a-fix-IP-address-on-the-Raspberry)
