@@ -1,5 +1,3 @@
-# Welcome to the NoVo Pi wiki!
-
 ## Automation project using Raspberry Pi for the discipline IA 351 of the School of Electrical Engineering and Computation.
 
 ### Goal: Build an WiFi sound system powered by Raspberry Pi.
@@ -15,9 +13,11 @@
 * Lucas H. Gabrielli
 * Fabiano Fruett
 
-#### [LED board Kicad Schematics and ICs Datasheets](https://github.com/ricardozago/NoVo-Pi/wiki/LED-board-Kicad-Schematics-and-ICs-Datasheets)
+## Main pages
 
-#### [Functionalities](https://github.com/ricardozago/NoVo-Pi/blob/master/Features.md)
+#### [Change log](https://github.com/ricardozago/NoVo-Pi/wiki/Change-Log)
+
+#### [LED board Kicad Schematics and ICs Datasheets](https://github.com/ricardozago/NoVo-Pi/wiki/LED-board-Kicad-Schematics-and-ICs-Datasheets)
  
 #### [Bill of Materials](https://github.com/ricardozago/NoVo-Pi/wiki/Bill-of-Materials)
 
