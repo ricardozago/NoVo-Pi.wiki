@@ -21,7 +21,7 @@
  
 #### [Bill of Materials](https://github.com/ricardozago/NoVo-Pi/wiki/Bill-of-Materials)
 
-#### [Intereseting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
+#### [Interesting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
 
 #### [Stage of the Project](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Stage%20of%20the%20project.md)
 
