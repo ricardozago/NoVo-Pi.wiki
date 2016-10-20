@@ -2,7 +2,7 @@
 
 17/10/2016 - Changes on the board layout, add circuit layout on the ["code" tab](https://github.com/ricardozago/NoVo-Pi/tree/master/PCB).
 
-10/10/2016 - 3D printing of the system box using a (Sethi3D AiP printer)[http://www.sethi3d.com.br/produto/impressora-sethi3d-aip.html].
+10/10/2016 - 3D printing of the system box using a [Sethi3D AiP printer](http://www.sethi3d.com.br/produto/impressora-sethi3d-aip.html).
 
 07/10/2016 - Assembly of LED board;
 
