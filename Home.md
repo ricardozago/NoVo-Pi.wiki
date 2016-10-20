@@ -4,7 +4,6 @@
 
 ### Goal: Build an WiFi sound system powered by Raspberry Pi.
 
-
 ### Members:
 
 * Arthur Zanatta da Costa RA: 116194
@@ -22,7 +21,7 @@
 
 #### [Functionalities](https://github.com/ricardozago/NoVo-Pi/blob/master/Features.md)
  
-#### [Material List](https://github.com/ricardozago/NoVo-Pi/blob/master/BOM%20(Bill%20of%20Materials).md)
+#### [Bill of Materials](https://github.com/ricardozago/NoVo-Pi/wiki/Bill-of-Materials)
 
 #### [Intereseting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
 
