@@ -25,7 +25,7 @@
 
 #### [Interesting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
 
-#### [State of the Project](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Stage%20of%20the%20project.md)
+#### [Roadmap](https://github.com/ricardozago/NoVo-Pi/wiki/Roadmap)
 
 ## Guides
 
