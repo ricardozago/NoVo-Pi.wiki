@@ -1,0 +1,14 @@
+- [x] Create formal proposal of the project;
+- [x] Calculate budget;
+- [x] Buy LED tape;
+- [x] Buy Bluetooth Stereo;
+- [x] Buy Raspberry Pi;
+- [x] Study Mopidy;
+- [x] Install Mopidy in Raspberry Pi;
+- [x] Use Mopidy basic functionalities;
+- [x] Study Mopidy API;
+- [x] Make LED blink according to music;
+- [x] Design case;
+- [] Make led blink even with a low volume music;
+- [] Create a Android APP to enter on the HTML page to choose music.
+
