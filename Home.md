@@ -18,6 +18,8 @@
 #### [Change log](https://github.com/ricardozago/NoVo-Pi/wiki/Change-Log)
 
 #### [LED board Kicad Schematics and ICs Datasheets](https://github.com/ricardozago/NoVo-Pi/wiki/LED-board-Kicad-Schematics-and-ICs-Datasheets)
+
+#### [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
  
 #### [Bill of Materials](https://github.com/ricardozago/NoVo-Pi/wiki/Bill-of-Materials)
 
