@@ -17,15 +17,15 @@
 
 #### [Change log](https://github.com/ricardozago/NoVo-Pi/wiki/Change-Log)
 
-#### * [LED board Kicad Schematics and ICs Datasheets](https://github.com/ricardozago/NoVo-Pi/wiki/LED-board-Kicad-Schematics-and-ICs-Datasheets)
+#### [LED board Kicad Schematics and ICs Datasheets](https://github.com/ricardozago/NoVo-Pi/wiki/LED-board-Kicad-Schematics-and-ICs-Datasheets)
 
-#### * [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
+#### [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
  
-#### * [Bill of Materials](https://github.com/ricardozago/NoVo-Pi/wiki/Bill-of-Materials)
+#### [Bill of Materials](https://github.com/ricardozago/NoVo-Pi/wiki/Bill-of-Materials)
 
-#### * [Interesting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
+#### [Interesting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
 
-#### * [State of the Project](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Stage%20of%20the%20project.md)
+#### [State of the Project](https://github.com/ricardozago/Audio-on-Demand-Rasp/blob/master/Stage%20of%20the%20project.md)
 
 ## Guides
 
