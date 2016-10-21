@@ -10,6 +10,6 @@
 
 07/10/2016 - Assembly of LED board and write program to blink led with music;
 
-03/10/2016 - [palmas_python2.py](https://github.com/ricardozago/NoVo-Pi/blob/master/palmas_python2.py): Learn how to integrate Mopidy with Python2 to use owr launcher to send commands to Mopidy (to pause music clapping hands);
+03/10/2016 - [palmas_python2.py](https://github.com/ricardozago/NoVo-Pi/blob/master/palmas_python2.py): Learn how to integrate Mopidy with Python2 to use our launcher to send commands to Mopidy (to pause music clapping hands);
 
 26/09/2016 - Create LED board layout and send to manufacture.
