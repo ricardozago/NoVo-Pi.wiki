@@ -9,6 +9,6 @@
 - [x] Study Mopidy API;
 - [x] Make LED blink according to music;
 - [x] Design case;
-- [] Make led blink even with a low volume music;
-- [] Create a Android APP to enter on the HTML page to choose music.
+- [ ] Make led blink even with a low volume music;
+- [ ] Create a Android APP to enter on the HTML page to choose music.
 
