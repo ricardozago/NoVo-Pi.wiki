@@ -1,6 +1,8 @@
-[Every project files is on the "code" tab, source codes, circuit layouts, 3d CAD layout, etc.](https://github.com/ricardozago/NoVo-Pi) This document is only to log project changes for the purposes of IA351 discipline.
+### [Every project files is on the "code" tab, source codes, circuit layouts, 3d CAD layout, etc.](https://github.com/ricardozago/NoVo-Pi)
 
-17/10/2016 - Add 3D printed box files to [project folder].
+#### This document is only to log project changes for the purposes of IA351 discipline.
+
+17/10/2016 - Add 3D printed box files to [project folder](https://github.com/ricardozago/NoVo-Pi/tree/master/3D-CAD).
 
 17/10/2016 - Changes on the board layout, add circuit layout on the ["code" tab](https://github.com/ricardozago/NoVo-Pi/tree/master/PCB).
 
