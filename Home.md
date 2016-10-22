@@ -17,7 +17,7 @@
 
 NoVo Pi is a Wi-Fi sound system powered by Raspberry Pi. From the software point of view, the system is based on Mopidy running as a HTTP music server. Users can access Mopidy by one of the many web extensions available (we recommend Mopify), our control script or our app (currently on development). From the hardware point of view, the system has a microphone MAX9812, attached to a signal conditioner that goes into a LED PCB attached to the Raspberry. The LEDs give valuable information about the stats of NoVo Pi and, together with the microphone, are used to sync the blinking with the current music. 
 
-General view of the first version:
+## General view of the first version:
 
 ![Diagram JPG](https://github.com/ricardozago/NoVo-Pi/blob/master/Wiki_Images/Components-Datasheets-and-Schematics/diagrama.jpg)
 
@@ -38,22 +38,18 @@ The following links teach you how to install and make your first setup of Mopidy
  
 ## Hardware
 
-**Mauricio write it and put the corresponding links.**
-
-## 3D printed box
-
-**Mauricio write it and put the corresponding links.**
-
-
-## Main pages
-
-#### [Change log](https://github.com/ricardozago/NoVo-Pi/wiki/Change-Log)
+**Mauricio write it.**
 
 #### [LED board Kicad Schematics and ICs Datasheets](https://github.com/ricardozago/NoVo-Pi/wiki/LED-board-Kicad-Schematics-and-ICs-Datasheets)
 
-#### [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
- 
 
+## 3D printed box
+
+**Mauricio write it.**
+
+#### [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
+
+## [Change log](https://github.com/ricardozago/NoVo-Pi/wiki/Change-Log)
 
 ## Guides
 
