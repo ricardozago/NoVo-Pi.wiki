@@ -172,7 +172,9 @@ and add the following lines:
     enabled = true
     debug = false
 
-To access Mopify from a browser, run Mopidy on the Raspberry and put the following URL in the address field: raspberry_ip:6680/Mopify
+To access Mopify from a browser, run Mopidy on the Raspberry and put the following URL in the address field: 
+
+    raspberry_ip:6680/Mopify
 
 Unfortunately, Mopify still don't have a support to play local files from the Raspberry. Give a shoutout to the creator [dirkgroenen](https://github.com/dirkgroenen) saying we want this feature. 
 Meanwhile, we also recommend the next web client to fulfill this gap. 
@@ -185,6 +187,8 @@ Before using Moped, you must edit the Mopidy config header [http] with the follo
 
     hostname = ::
 
-To access Moped from a browser, run Mopidy on the Raspberry and put the following URL in the address field: raspberry_ip:6680/moped
+To access Moped from a browser, run Mopidy on the Raspberry and put the following URL in the address field: 
+
+    raspberry_ip:6680/moped
 
 ## The final [result]()
