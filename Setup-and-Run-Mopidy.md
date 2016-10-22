@@ -154,9 +154,18 @@ It's not necessary to modify the configuration file to run it.
 
 More details about the Spotify tunigo for Mopidy can be found [here](https://github.com/trygveaa/mopidy-spotify-tunigo) 
 
-### Moped
+### Web clients
 
-Moped is a Mopidy Web Client capable of running in the most popular browsers. The instructions to install it on your Raspberry cab be found [here](https://github.com/martijnboland/moped)
+#### Mopify
+
+Mopify is in our opinion the best Mopidy web client to intercat with Mopidy. It has a very Spotify like design and it integrates great with the Spotify itself. Besides, it has great features like the possibility of multiple user build a single queue of music to play and the Station feature in each Mopify will select musics automatically for your given input (i.e. an artist, a song, a playlist and etc.).
+
+
+Unfortunately, Mopify still don't have a support to play local files from the Raspberry. That is why we also recommend the next web client to fulfill this gap. 
+
+#### Moped
+
+Moped is a Mopidy web client capable of running in the most popular browsers, playing Spotify streams and local files. The instructions to install it on your Raspberry cab be found [here](https://github.com/martijnboland/moped)
 
 Before using Moped, you must edit the Mopidy config header [http] with the following:
 
@@ -164,4 +173,4 @@ hostname = Raspberry_IP_address
 
 To access Moped from a browser, put the following URL in the address field: hostname:port/moped
 
-##The final [result]()
+## The final [result]()
