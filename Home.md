@@ -38,14 +38,10 @@ The following links teach you how to install and make your first setup of Mopidy
  
 ## Hardware
 
-**Mauricio write it.**
-
 #### [LED board Kicad Schematics and ICs Datasheets](https://github.com/ricardozago/NoVo-Pi/wiki/LED-board-Kicad-Schematics-and-ICs-Datasheets)
 
 
 ## 3D printed box
-
-**Mauricio write it.**
 
 #### [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
 
