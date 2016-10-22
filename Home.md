@@ -20,6 +20,8 @@ NoVo Pi is a Wi-Fi sound system powered by Raspberry Pi. From the software point
 ## [Bill of Materials](https://github.com/ricardozago/NoVo-Pi/wiki/Bill-of-Materials)
 
 
+## [Roadmap](https://github.com/ricardozago/NoVo-Pi/wiki/Roadmap)
+
 ## Software
 
 The main building block of NoVo Pi is the Mopidy music server. It is a open source MPD and HTTP music server written in Python capable of run in the Raspberry Pi. In the NoVo Pi project, we mainly focus on the HTTP extension of Mopidy.
@@ -47,7 +49,7 @@ The following links teach you how to install and make your first setup of Mopidy
 
 #### [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
  
-#### [Roadmap](https://github.com/ricardozago/NoVo-Pi/wiki/Roadmap)
+
 
 ## Guides
 
