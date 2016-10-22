@@ -5,10 +5,10 @@
 - [x] Buy Raspberry Pi;
 - [x] Study Mopidy;
 - [x] Install Mopidy in Raspberry Pi;
-- [x] Use Mopidy basic functionalities;
+- [x] Use Mopidy basic functionalities for HTTP music server;
 - [x] Study Mopidy API;
 - [x] Make LED blink according to music;
-- [x] Design case;
-- [ ] Make led blink even with a low volume music;
-- [ ] Create a Android APP to enter on the HTML page to choose music.
-
+- [x] Design and fabricate a 3D printed case;
+- [x] Create control script novo_pi.py for all modules of NoVo Pi
+- [x] Create script to blink LED according with status of NoVo Pi and according with the music
+- [ ] Create a Android app to interact with NoVo Pi.
