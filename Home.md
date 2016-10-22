@@ -47,10 +47,6 @@ The following links teach you how to install and make your first setup of Mopidy
 
 #### [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
  
-
-
-#### [Interesting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
-
 #### [Roadmap](https://github.com/ricardozago/NoVo-Pi/wiki/Roadmap)
 
 ## Guides
