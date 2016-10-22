@@ -160,6 +160,16 @@ More details about the Spotify tunigo for Mopidy can be found [here](https://git
 
 Mopify is in our opinion the best Mopidy web client to intercat with Mopidy. It has a very Spotify like design and it integrates great with the Spotify itself. Besides, it has great features like the possibility of multiple user build a single queue of music to play and the Station feature in each Mopify will select musics automatically for your given input (i.e. an artist, a song, a playlist and etc.).
 
+The instructions to install Mopify can be found [here](https://github.com/dirkgroenen/mopidy-mopify#installation)
+
+Before using Mopify, you must edit the Mopidy config header [http] with the following:
+
+    hostname = ::
+and add the following lines:
+
+[mopify]
+enabled = true
+debug = false
 
 Unfortunately, Mopify still don't have a support to play local files from the Raspberry. That is why we also recommend the next web client to fulfill this gap. 
 
@@ -169,7 +179,7 @@ Moped is a Mopidy web client capable of running in the most popular browsers, pl
 
 Before using Moped, you must edit the Mopidy config header [http] with the following:
 
-hostname = Raspberry_IP_address
+    hostname = ::
 
 To access Moped from a browser, put the following URL in the address field: hostname:port/moped
 
