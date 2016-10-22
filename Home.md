@@ -22,6 +22,9 @@ NoVo Pi is a Wi-Fi sound system powered by Raspberry Pi. From the software point
 
 The main building block of NoVo Pi is the Mopidy music server. It is a open source MPD and HTTP music server written in Python capable of run in the Raspberry Pi. In the NoVo Pi project, we mainly focus on the HTTP extension of Mopidy.
 The following links teach you how to install and make your first setup of Mopidy on your Raspberry.
+
+[Install Mopidy](https://docs.mopidy.com/en/latest/installation/debian/#debian-install) **NOTE:** We strongly suggest the use of the new Raspbian Jessie OS with Pixel
+[Setup and run Mopidy](https://github.com/ricardozago/NoVo-Pi/wiki/Setup-and-Run-Mopidy)
  
  
 ## Main pages
