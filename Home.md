@@ -13,6 +13,10 @@
 * Lucas H. Gabrielli
 * Fabiano Fruett
 
+## Details of the project
+
+NoVo Pi is a Wi-Fi sound system powered by Raspberry Pi. From the software point of view, the system is based on Mopidy running as a HTTP music server. Users can access Mopidy by web extensions, our control scripts or our app (currently on development). From the hardware point of view, the system has a microphone PUT THE MODEL, attached to a signal conditioner that goes into a PCB of LEDs attached to the Raspberry. The LEDs give valuable information about the stats of NoVo Pi and, together with the microphone, are used to sync the blinking with the current music. 
+
 ## Main pages
 
 #### [Change log](https://github.com/ricardozago/NoVo-Pi/wiki/Change-Log)
