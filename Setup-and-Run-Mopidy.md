@@ -73,6 +73,8 @@ Open the configuration file and uncomment the content of the following headers:
 
 The extension for playing local files is bundled in the default installation of Mopody. When adding or deleting songs, it's necessary to update Mopidy local library with the command:
 
+    mopidy local scan
+
 
 The default media directory is $XDG_MUSIC_DIR, which means that its located in under the Music folder of your user (probably will be ~/Music). All local files should be put in this directory.
 
@@ -126,7 +128,7 @@ where **x** is the integer saw in the uuid list.
 
 5.1 Update Mopidy library with the command:
 
-    mopidy local scab
+    mopidy local scan
 
 #### Step 6 - Unmount the flash drive
 
@@ -138,7 +140,7 @@ More details about the local file extension can be found [here](https://docs.mop
 
 ### Spotify
 
-The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a premium account to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file. Note that this credentials must be from Spotify. Facebook login will not work.
+The extension for streaming from Spotify is bundled in the default installation of Mopody. It's necessary to have a **premium account** to use this feature. Before using it, it's necessary to set up the user and the password in the configuration file. Note that this credentials must be from Spotify. Facebook login will not work.
 
 More details about the Mopidy Spotify extension can be found [here](https://github.com/mopidy/mopidy-spotify)
 
