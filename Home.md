@@ -15,7 +15,9 @@
 
 ## Details of the project
 
-NoVo Pi is a Wi-Fi sound system powered by Raspberry Pi. From the software point of view, the system is based on Mopidy running as a HTTP music server. Users can access Mopidy by one of the many web extensions available (we recommend Mopify), our control script or our app (currently on development). From the hardware point of view, the system has a microphone **PUT THE MODEL**, attached to a signal conditioner that goes into a LED PCB attached to the Raspberry. The LEDs give valuable information about the stats of NoVo Pi and, together with the microphone, are used to sync the blinking with the current music. 
+NoVo Pi is a Wi-Fi sound system powered by Raspberry Pi. From the software point of view, the system is based on Mopidy running as a HTTP music server. Users can access Mopidy by one of the many web extensions available (we recommend Mopify), our control script or our app (currently on development). From the hardware point of view, the system has a microphone MAX9812, attached to a signal conditioner that goes into a LED PCB attached to the Raspberry. The LEDs give valuable information about the stats of NoVo Pi and, together with the microphone, are used to sync the blinking with the current music. 
+
+## [Bill of Materials](https://github.com/ricardozago/NoVo-Pi/wiki/Bill-of-Materials)
 
 
 ## Software
@@ -23,10 +25,20 @@ NoVo Pi is a Wi-Fi sound system powered by Raspberry Pi. From the software point
 The main building block of NoVo Pi is the Mopidy music server. It is a open source MPD and HTTP music server written in Python capable of run in the Raspberry Pi. In the NoVo Pi project, we mainly focus on the HTTP extension of Mopidy.
 The following links teach you how to install and make your first setup of Mopidy on your Raspberry.
 
-[Install Mopidy](https://docs.mopidy.com/en/latest/installation/debian/#debian-install) **NOTE:** We strongly suggest the use of the new Raspbian Jessie OS with Pixel
-[Setup and run Mopidy](https://github.com/ricardozago/NoVo-Pi/wiki/Setup-and-Run-Mopidy)
+#### [Install Mopidy](https://docs.mopidy.com/en/latest/installation/debian/#debian-install) 
+**NOTE:** We strongly suggest the use of the new Raspbian Jessie OS with Pixel
+
+#### [Setup and run Mopidy](https://github.com/ricardozago/NoVo-Pi/wiki/Setup-and-Run-Mopidy)
  
- 
+## Hardware
+
+**Mauricio write it and put the corresponding links.**
+
+## 3D printed box
+
+**Mauricio write it and put the corresponding links.**
+
+
 ## Main pages
 
 #### [Change log](https://github.com/ricardozago/NoVo-Pi/wiki/Change-Log)
@@ -35,7 +47,7 @@ The following links teach you how to install and make your first setup of Mopidy
 
 #### [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
  
-#### [Bill of Materials](https://github.com/ricardozago/NoVo-Pi/wiki/Bill-of-Materials)
+
 
 #### [Interesting Links](https://github.com/ricardozago/Audio-on-Demand-Rasp/wiki/Interesting-Links)
 
