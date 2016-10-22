@@ -16,6 +16,3 @@ Board Layout:
 
 ![Board Layout](https://github.com/ricardozago/NoVo-Pi/blob/master/Wiki_Images/Components-Datasheets-and-Schematics/Board%20Layout.png)
 
-Diagram:
-
-![Diagram JPG](https://github.com/ricardozago/NoVo-Pi/blob/master/Wiki_Images/Components-Datasheets-and-Schematics/diagrama.jpg)
