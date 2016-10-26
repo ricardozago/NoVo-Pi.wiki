@@ -50,6 +50,10 @@ A 3D printed case has been created to protect the microphone, raspberry and A/D 
 
 ## [Change log](https://github.com/ricardozago/NoVo-Pi/wiki/Change-Log)
 
+## Android App
+
+Currently, we are working to make NoVo Pi independent of a terminal. All the commands and configurations will be made through a smart device. Our version of the Android app can be found on [this](https://github.com/ArthurZC23/NoVo-Pi-App) GitHub page.
+
 ## Guides
 
 #### [Connecting to Bluetooth Speaker](https://github.com/ricardozago/NoVo-Pi/wiki/Connecting-to-Bluetooth-Speaker)
