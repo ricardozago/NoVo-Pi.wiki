@@ -56,7 +56,7 @@ Currently, we are working to make NoVo Pi independent of a terminal. All the com
 
 The overview and details of the app can be found at:
 
-[NoVo Pi Android app]()
+#### [NoVo Pi Android app](https://github.com/ricardozago/NoVo-Pi/wiki/Android-App)
 
 ## Guides
 
