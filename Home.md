@@ -65,3 +65,5 @@ The overview and details of the app can be found at:
 #### [Receiving Files and Audio via Bluetooth on the raspberry Pi](https://github.com/ricardozago/NoVo-Pi/wiki/Receiving-Files-and-Audio-via-Bluetooth-on-the-raspberry-Pi)
 
 #### [Setup a fix IP address on the Raspberry](https://github.com/ricardozago/NoVo-Pi/wiki/Setup-a-fix-IP-address-on-the-Raspberry)
+
+#### [Connecting Raspberry Pi to Eduroam (Unicamp)](https://github.com/ricardozago/NoVo-Pi/wiki/Connecting-Raspberry-Pi-to-Eduroam-(Unicamp))
