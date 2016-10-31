@@ -39,13 +39,13 @@ The following links teach you how to install and make your first setup of Mopidy
 ## Hardware
 
 The NoVo Pi Sound System includes an extension board for Raspberry Pi 40 pin header. This board contains 15 LEDs blinking based on the current music rhythm. To avoid permanent damage to RasPi GPIO system (3.3V rail can't drive more than 50mA) an ULN2003 buffer has been used. The 15 LEDs are placed like a 'V', producing a nice design.
-An electret microphone with a 20dB fixed gain audio amplifier (MAX9812) sends the environment sound and music to an I2C A/D converter (PCF8591). A script has been developed to identify volume level variation and flash the LEDs.
+An electret microphone with a 20dB fixed gain audio amplifier (MAX9812) sends the environment sound and music to an I2C A/D converter (PCF8591). A script has been developed to identify volume level variation and blink the LEDs.
  
 #### [LED board Kicad Schematics and ICs Datasheets](https://github.com/ricardozago/NoVo-Pi/wiki/LED-board-Kicad-Schematics-and-ICs-Datasheets)
 
 ## 3D printed box
 
-A 3D printed case has been created to protect the microphone, raspberry and A/D Converter using Inventor:
+A 3D printed case has been created to protect the microphone, Raspberry and A/D Converter using Inventor:
 #### [3D Printed Box](https://github.com/ricardozago/NoVo-Pi/wiki/3D-Printed-Box)
 
 ## [Change log](https://github.com/ricardozago/NoVo-Pi/wiki/Change-Log)
